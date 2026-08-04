@@ -7,6 +7,12 @@ FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
 PROJECT_SOURCES = project.v
+PROJECT_SOURCES += Vedic_Mult_comb.v
+PROJECT_SOURCES += cla_tree.v
+PROJECT_SOURCES += CLA_grouped.v
+PROJECT_SOURCES += calc_carries.v
+PROJECT_SOURCES += half_adder.v
+PROJECT_SOURCES += Vedic_mult_2bit.v
 
 ifneq ($(GATES),yes)
 
