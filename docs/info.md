@@ -1,3 +1,7 @@
+
+
+
+
 <!---
 
 This file is used to generate your project datasheet. Please fill in the information below and delete any unused
@@ -9,11 +13,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+4-bit input Vedic multiplier based on the work presented in 
+https://www.nature.com/articles/s41598-026-38147-w
+
 
 ## How to test
 
-Explain how to use your project
+The test 'test.py' encaptures several two 4-bit multiplication cases 
 
 ## External hardware
 
